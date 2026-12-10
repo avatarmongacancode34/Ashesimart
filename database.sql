@@ -113,11 +113,6 @@ CREATE TABLE order_items (
     FOREIGN KEY (product_id) REFERENCES products(id) ON DELETE SET NULL
 );
 
--- =====================================================================
--- SAMPLE (SEED) DATA
--- All four accounts use the password:  Password123
--- The long string below is password_hash('Password123', PASSWORD_DEFAULT).
--- =====================================================================
 
 INSERT INTO users (id, full_name, email, password_hash, role) VALUES
 (1, 'Site Admin',     'admin@ashesi.edu.gh',       '$2y$10$qT6ht8jbLvqnSAiODNXhlOObOS9KhCkFnfFregBRW3v9scBRGkVNe', 'admin'),
